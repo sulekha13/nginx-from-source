@@ -1,0 +1,24 @@
+2025/07/31 06:33:51 [notice] 16841#0: signal process started
+2025/07/31 07:23:41 [notice] 17619#0: signal process started
+2025/07/31 07:23:41 [error] 17619#0: open() "/opt/nginx/logs/nginx.pid" failed (2: No such file or directory)
+2025/07/31 07:27:35 [notice] 17653#0: signal process started
+2025/07/31 07:27:35 [error] 17653#0: open() "/opt/nginx/logs/nginx.pid" failed (2: No such file or directory)
+2025/07/31 07:31:54 [error] 17659#0: *1 open() "/opt/nginx/html/favicon.ico" failed (2: No such file or directory), client: 127.0.0.1, server: aman.su.neo, request: "GET /favicon.ico HTTP/1.1", host: "aman.su.neo", referrer: "http://aman.su.neo/su.png"
+2025/08/05 06:00:57 [emerg] 9191#0: bind() to 0.0.0.0:80 failed (98: Address already in use)
+2025/08/05 06:00:57 [emerg] 9191#0: bind() to 0.0.0.0:80 failed (98: Address already in use)
+2025/08/05 06:00:57 [emerg] 9191#0: bind() to 0.0.0.0:80 failed (98: Address already in use)
+2025/08/05 06:00:57 [emerg] 9191#0: bind() to 0.0.0.0:80 failed (98: Address already in use)
+2025/08/05 06:00:57 [emerg] 9191#0: bind() to 0.0.0.0:80 failed (98: Address already in use)
+2025/08/05 06:00:57 [emerg] 9191#0: still could not bind()
+2025/08/05 06:05:10 [error] 9215#0: *1 open() "/opt/nginx/html/favicon.ico" failed (2: No such file or directory), client: 127.0.0.1, server: aman.su.neo, request: "GET /favicon.ico HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:8080/"
+2025/08/05 06:05:45 [notice] 10255#0: signal process started
+2025/08/05 06:53:43 [error] 3432#0: *7 open() "/opt/nginx/html/favicon.ico" failed (2: No such file or directory), client: 127.0.0.1, server: aman.su.neo, request: "GET /favicon.ico HTTP/1.1", host: "localhost", referrer: "http://localhost/su.png"
+2025/08/07 06:22:51 [emerg] 21769#0: invalid number of arguments in "auth_basic" directive in /opt/nginx/conf/nginx.conf:55
+2025/08/07 06:31:36 [emerg] 24680#0: invalid number of arguments in "auth_basic" directive in /opt/nginx/conf/nginx.conf:42
+2025/08/07 06:38:10 [emerg] 26845#0: invalid number of arguments in "auth_basic" directive in /opt/nginx/conf/nginx.conf:42
+2025/08/07 06:39:55 [emerg] 27430#0: invalid number of arguments in "auth_basic" directive in /opt/nginx/conf/nginx.conf:42
+2025/08/08 06:41:56 [emerg] 53506#0: "location" directive is not allowed here in /opt/nginx/conf/nginx.conf:37
+2025/08/08 06:46:09 [emerg] 54876#0: "location" directive is not allowed here in /opt/nginx/conf/nginx.conf:32
+2025/08/08 06:50:59 [emerg] 56479#0: "location" directive is not allowed here in /opt/nginx/conf/nginx.conf:41
+2025/08/20 09:39:12 [alert] 9214#0: unlink() "/opt/nginx/logs/nginx.pid" failed (2: No such file or directory)
+2025/08/20 09:39:42 [emerg] 108174#0: invalid number of arguments in "include" directive in /opt/nginx/conf/nginx.conf:18
